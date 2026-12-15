@@ -1,0 +1,8 @@
+kind,source,target
+polarity,0,NEG
+polarity,1,NEU
+polarity,2,POS
+category_component,FANS_COOLING,FANS&COOLING
+category_component,HARD_DISK,HARD_DISC
+category_component,OUTOFSCOPE,OUT_OF_SCOPE
+category_case,all,uppercase before component mapping

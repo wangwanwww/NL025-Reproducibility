@@ -1,0 +1,7 @@
+subset,records,unique_texts,instances,within_record_dedup_quads,NEG,NEU,POS
+A,2863,2852,4055,4055,1337,220,2498
+B,2307,2298,3281,3281,1078,176,2027
+removed,556,554,774,774,259,44,471
+fixed_test,816,816,1161,1156,380,65,716
+overlap,554,554,776,772,260,44,472
+non_overlap,262,262,385,384,120,21,244

@@ -1,0 +1,13 @@
+subset,metric,condition,mean,sample_sd
+overlap,acc,A,0.92502,0.009104
+overlap,acc,B,0.86468,0.004364
+overlap,acc,A_minus_B,0.06034,0.009582
+overlap,macro_f1,A,0.84686,0.021005
+overlap,macro_f1,B,0.72064,0.008015
+overlap,macro_f1,A_minus_B,0.12622,0.021020
+non_overlap,acc,A,0.86438,0.008505
+non_overlap,acc,B,0.85608,0.012243
+non_overlap,acc,A_minus_B,0.00830,0.018116
+non_overlap,macro_f1,A,0.73066,0.025806
+non_overlap,macro_f1,B,0.71762,0.019344
+non_overlap,macro_f1,A_minus_B,0.01304,0.025878

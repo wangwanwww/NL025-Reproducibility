@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "A": 4055,
+  "B": 3281,
+  "draws": 5,
+  "seed": 42,
+  "batch": 32,
+  "maxlen": 128,
+  "epochs": 3,
+  "lr": 2e-05,
+  "model": "models/bert-base-uncased",
+  "overlap_texts": 554,
+  "test_overlap": 776,
+  "test_non_overlap": 385
+ },
+ "A_full": {
+  "all": {
+   "acc": 0.9018,
+   "macro_f1": 0.8156,
+   "n": 1161
+  },
+  "overlap": {
+   "acc": 0.9253,
+   "macro_f1": 0.8533,
+   "n": 776
+  },
+  "non_overlap": {
+   "acc": 0.8545,
+   "macro_f1": 0.7342,
+   "n": 385
+  },
+  "secs": 31.5
+ },
+ "B_no_overlap": {
+  "all": {
+   "acc": 0.8665,
+   "macro_f1": 0.7277,
+   "n": 1161
+  },
+  "overlap": {
+   "acc": 0.8634,
+   "macro_f1": 0.7181,
+   "n": 776
+  },
+  "non_overlap": {
+   "acc": 0.8727,
+   "macro_f1": 0.7509,
+   "n": 385
+  },
+  "secs": 24.5
+ },
+ "A_prime": [
+  {
+   "all": {
+    "acc": 0.8889,
+    "macro_f1": 0.7783,
+    "n": 1161
+   },
+   "overlap": {
+    "acc": 0.9111,
+    "macro_f1": 0.8152,
+    "n": 776
+   },
+   "non_overlap": {
+    "acc": 0.8442,
+    "macro_f1": 0.7003,
+    "n": 385
+   },
+   "secs": 24.3,
+   "draw": 0
+  },
+  {
+   "all": {
+    "acc": 0.8898,
+    "macro_f1": 0.7794,
+    "n": 1161
+   },
+   "overlap": {
+    "acc": 0.9098,
+    "macro_f1": 0.8129,
+    "n": 776
+   },
+   "non_overlap": {
+    "acc": 0.8494,
+    "macro_f1": 0.705,
+    "n": 385
+   },
+   "secs": 24.4,
+   "draw": 1
+  },
+  {
+   "all": {
+    "acc": 0.8837,
+    "macro_f1": 0.7801,
+    "n": 1161
+   },
+   "overlap": {
+    "acc": 0.9021,
+    "macro_f1": 0.8038,
+    "n": 776
+   },
+   "non_overlap": {
+    "acc": 0.8468,
+    "macro_f1": 0.7303,
+    "n": 385
+   },
+   "secs": 24.2,
+   "draw": 2
+  },
+  {
+   "all": {
+    "acc": 0.8854,
+    "macro_f1": 0.754,
+    "n": 1161
+   },
+   "overlap": {
+    "acc": 0.9046,
+    "macro_f1": 0.7936,
+    "n": 776
+   },
+   "non_overlap": {
+    "acc": 0.8468,
+    "macro_f1": 0.6603,
+    "n": 385
+   },
+   "secs": 24.3,
+   "draw": 3
+  },
+  {
+   "all": {
+    "acc": 0.888,
+    "macro_f1": 0.7744,
+    "n": 1161
+   },
+   "overlap": {
+    "acc": 0.9034,
+    "macro_f1": 0.7977,
+    "n": 776
+   },
+   "non_overlap": {
+    "acc": 0.8571,
+    "macro_f1": 0.7227,
+    "n": 385
+   },
+   "secs": 24.3,
+   "draw": 4
+  }
+ ],
+ "summary": {
+  "overlap_f1_mean": 0.8046,
+  "overlap_f1_sd": 0.0094,
+  "non_overlap_f1_mean": 0.7037,
+  "all_f1_mean": 0.7732
+ }
+}

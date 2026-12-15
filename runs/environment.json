@@ -1,0 +1,22 @@
+{
+  "base": "Python 3.12.3, torch 2.5.1+cu124 (existing AutoDL image)",
+  "pip_phases": [
+    [
+      "transformers==4.46.3",
+      "scikit-learn==1.5.2"
+    ]
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "batch": 32,
+  "epochs": 3,
+  "maxlen": 128,
+  "lr": 2e-05,
+  "weights": "google-bert/bert-base-uncased",
+  "note": "A/B paired seeds; old Aprime remains separate sampling experiment"
+}

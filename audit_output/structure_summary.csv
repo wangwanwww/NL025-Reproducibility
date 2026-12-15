@@ -1,0 +1,16 @@
+﻿指标,数值
+records,24464
+quads,37560
+missing_field,0
+field_count,0
+type_error,0
+reverse_range,0
+single_endpoint,0
+negative_other,0
+zero_len,1
+out_of_range,0
+invalid_sent,0
+term_mismatch,0
+polarity_conflict_groups,662
+term_checks,43791
+term_mismatch_total,0

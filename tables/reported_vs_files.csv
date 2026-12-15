@@ -1,0 +1,8 @@
+benchmark,domain,paper_records,file_records,file_minus_paper_records,paper_quads,raw_quads,raw_minus_paper_quads,dedup_quads,dedup_minus_paper_quads
+ACOS,Laptop,4076,4076,0,5758,5773,15,5758,0
+ACOS,Restaurant,2286,2284,-2,3658,3661,3,3658,0
+MEMD-ABSA,Books,2967,2967,0,4507,4507,0,4507,0
+MEMD-ABSA,Clothing,2373,2373,0,3416,3416,0,3416,0
+MEMD-ABSA,Hotel,3526,3526,0,6017,6017,0,6017,0
+MEMD-ABSA,Laptop,4076,4086,10,5758,5690,-68,5690,-68
+MEMD-ABSA,Restaurant,5152,5152,0,8496,8496,0,8496,0

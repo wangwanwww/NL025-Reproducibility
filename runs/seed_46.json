@@ -1,0 +1,53 @@
+{
+ "meta": {
+  "A": 4055,
+  "B": 3281,
+  "draws": 0,
+  "seed": 46,
+  "batch": 32,
+  "maxlen": 128,
+  "epochs": 3,
+  "lr": 2e-05,
+  "model": "models/bert-base-uncased",
+  "overlap_texts": 554,
+  "test_overlap": 776,
+  "test_non_overlap": 385
+ },
+ "A_full": {
+  "all": {
+   "acc": 0.8975,
+   "macro_f1": 0.7913,
+   "n": 1161
+  },
+  "overlap": {
+   "acc": 0.9124,
+   "macro_f1": 0.8139,
+   "n": 776
+  },
+  "non_overlap": {
+   "acc": 0.8675,
+   "macro_f1": 0.7421,
+   "n": 385
+  },
+  "secs": 31.1
+ },
+ "B_no_overlap": {
+  "all": {
+   "acc": 0.8544,
+   "macro_f1": 0.712,
+   "n": 1161
+  },
+  "overlap": {
+   "acc": 0.8621,
+   "macro_f1": 0.7183,
+   "n": 776
+  },
+  "non_overlap": {
+   "acc": 0.839,
+   "macro_f1": 0.7,
+   "n": 385
+  },
+  "secs": 25.4
+ },
+ "A_prime": []
+}

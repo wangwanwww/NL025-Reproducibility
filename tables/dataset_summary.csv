@@ -1,0 +1,8 @@
+benchmark,domain,records,unique_texts,raw_quads,within_record_dedup_quads,affected_records,extra_quads,implicit_aspect_records,implicit_opinion_records,either_implicit_records,extra_identical_records,repeated_text_groups,extra_text_occurrences,multiversion_groups,extra_versions,train_dev_texts,train_test_texts,dev_test_texts,all_three_texts
+ACOS,Laptop,4076,4052,5773,5758,14,15,1028,1435,2089,20,22,24,4,4,5,6,0,0
+ACOS,Restaurant,2284,2276,3661,3658,3,3,770,608,1031,8,8,8,0,0,0,3,0,0
+MEMD-ABSA,Books,2967,2967,4507,4507,0,0,1066,1159,1745,0,0,0,0,0,0,0,0,0
+MEMD-ABSA,Clothing,2373,2373,3416,3416,0,0,882,626,1247,0,0,0,0,0,0,0,0,0
+MEMD-ABSA,Hotel,3526,3526,6017,6017,0,0,1061,766,1489,0,0,0,0,0,0,0,0,0
+MEMD-ABSA,Laptop,4086,4070,5690,5690,0,0,1125,1476,2182,14,14,16,2,2,5,0,0,0
+MEMD-ABSA,Restaurant,5152,5152,8496,8496,0,0,1547,1176,2149,0,0,0,0,0,0,0,0,0

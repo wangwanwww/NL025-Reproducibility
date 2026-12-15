@@ -1,0 +1,8 @@
+﻿数据,完全重复记录额外条数,重复文本组数(额外记录数),含多套四元组文本组数,记录内重复四元组额外条目,划分间共有文本组
+Restaurant-ACOS,8,8(8),0,3,train-test:3
+Laptop-ACOS,20,22(24),4,15,train-dev:5;train-test:6
+MEMD-ABSA-Books,0,0(0),0,0,0
+MEMD-ABSA-Clothing,0,0(0),0,0,0
+MEMD-ABSA-Hotel,0,0(0),0,0,0
+MEMD-ABSA-Restaurant,0,0(0),0,0,0
+MEMD-ABSA-Laptop,14,14(16),2,0,Train-Dev:5

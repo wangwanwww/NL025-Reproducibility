@@ -1,0 +1,3 @@
+domain,acos_texts,memd_texts,exact_shared_texts,normalized_shared_texts,additional_normalized_matches,single_version_equal,multiple_versions_equal,unequal_version_sets,partial_matches,equal_unions
+Restaurant,2276,5152,0,0,0,0,0,0,0,0
+Laptop,4052,4070,3252,3252,0,3249,2,1,1,3251

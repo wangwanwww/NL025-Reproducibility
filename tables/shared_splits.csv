@@ -1,0 +1,6 @@
+ACOS_splits,MEMD_train_only,MEMD_dev_only,MEMD_train_and_dev,total
+train_only,2065,280,3,2348
+dev_only,226,29,0,255
+test_only,548,91,0,639
+train_and_dev,4,0,0,4
+train_and_test,4,0,2,6
